@@ -5,7 +5,7 @@
 {
     "name": "Shopinvader Search Engine Product Stock",
     "summary": "This module is used to export stock data to search engine",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "development_status": "Alpha",
     "category": "e-commerce",
     "website": "https://github.com/shopinvader/odoo-shopinvader-search-engine",
@@ -19,5 +19,4 @@
         "data/queue_job_function_data.xml",
     ],
     "external_dependencies": {"python": ["python-slugify[unidecode]"]},
-    "installable": False,
 }
