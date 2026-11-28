@@ -27,8 +27,8 @@ class TestProductBinding(TestBindingIndexBase):
                     Command.create(
                         {
                             "base": "list_price",
-                            "compute_price": "percentage",
-                            "percent_price": 20,
+                            "compute_price": "discount",
+                            "price_discount": 20,
                         }
                     )
                 ],

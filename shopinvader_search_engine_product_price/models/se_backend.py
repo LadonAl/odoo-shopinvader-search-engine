@@ -7,7 +7,4 @@ from odoo import fields, models
 class SeBackend(models.Model):
     _inherit = "se.backend"
 
-    pricelist_id = fields.Many2one(
-        "product.pricelist",
-        string="Pricelist",
-    )
+    pricelist_id = fields.Many2one("product.pricelist")
