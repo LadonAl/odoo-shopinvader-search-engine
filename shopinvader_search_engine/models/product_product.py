@@ -6,7 +6,7 @@ from odoo import api, models
 
 class ProductProduct(models.Model):
     _name = "product.product"
-    _inherit = ["product.product", "se.indexable.record"]
+    _inherit = ["product.product", "se.indexable.record"]  # noqa: RUF012
 
     @api.model
     def _get_shopinvader_product_variants(self, product_ids):

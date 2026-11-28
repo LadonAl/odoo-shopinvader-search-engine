@@ -1,2 +1,9 @@
 odoo-test-helper
 vcrpy-unittest
+odoo-addon-base_partition @ git+https://github.com/LadonAl/server-tools.git@20.0-mig-base_partition#subdirectory=base_partition
+odoo-addon-connector_search_engine @ git+https://github.com/LadonAl/search-engine.git@20.0-mig-connector_search_engine#subdirectory=connector_search_engine
+odoo-addon-extendable @ git+https://github.com/LadonAl/rest-framework.git@20.0-mig-extendable#subdirectory=extendable
+odoo-addon-pydantic @ git+https://github.com/LadonAl/rest-framework.git@20.0-mig-pydantic#subdirectory=pydantic
+odoo-addon-search_engine_serializer_pydantic @ git+https://github.com/LadonAl/search-engine.git@20.0-mig-search_engine_serializer_pydantic#subdirectory=search_engine_serializer_pydantic
+odoo-addon-server_environment @ git+https://github.com/OCA/server-env.git@refs/pull/307/head#subdirectory=server_environment
+odoo-addon-shopinvader_product @ git+https://github.com/LadonAl/odoo-shopinvader-catalog.git@20.0-mig-shopinvader_product#subdirectory=shopinvader_product

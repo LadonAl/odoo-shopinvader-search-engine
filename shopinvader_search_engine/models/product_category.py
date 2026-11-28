@@ -6,11 +6,10 @@ from odoo import api, fields, models
 
 class ProductCategory(models.Model):
     _name = "product.category"
-    _inherit = ["product.category", "se.indexable.record"]
+    _inherit = ["product.category", "se.indexable.record"]  # noqa: RUF012
 
     shopinvader_parent_id = fields.Many2one(
         "product.category",
-        "Shopinvader Parent",
         compute="_compute_parent_category",
     )
     shopinvader_child_ids = fields.Many2many(

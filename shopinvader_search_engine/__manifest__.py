@@ -4,7 +4,7 @@
 
 {
     "name": "Shopinvader Catalog Search Engine Connector",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "author": "Akretion",
     "website": "https://github.com/shopinvader/odoo-shopinvader-search-engine",
     "license": "AGPL-3",
@@ -15,5 +15,4 @@
     ],
     "data": [],
     "development_status": "Alpha",
-    "installable": False,
 }
