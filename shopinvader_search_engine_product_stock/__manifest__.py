@@ -19,4 +19,5 @@
         "data/queue_job_function_data.xml",
     ],
     "external_dependencies": {"python": ["python-slugify[unidecode]"]},
+    "installable": False,
 }

@@ -12,4 +12,5 @@
     "depends": ["product_get_price_helper", "shopinvader_search_engine"],
     "data": ["views/se_backend.xml", "views/se_index.xml"],
     "development_status": "Alpha",
+    "installable": False,
 }
