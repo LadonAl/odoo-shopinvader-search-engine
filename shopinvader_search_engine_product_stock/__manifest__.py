@@ -5,13 +5,12 @@
 {
     "name": "Shopinvader Search Engine Product Stock",
     "summary": "This module is used to export stock data to search engine",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "development_status": "Alpha",
     "category": "e-commerce",
     "website": "https://github.com/shopinvader/odoo-shopinvader-search-engine",
     "author": "Akretion,ACSONE SA/NV,Camptocamp",
     "license": "AGPL-3",
-    "installable": False,
     "depends": ["stock", "shopinvader_search_engine"],
     "data": [
         "views/se_backend.xml",

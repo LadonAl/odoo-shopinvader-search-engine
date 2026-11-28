@@ -72,7 +72,6 @@ class StockCommonCase(TestBindingIndexBase, JobMixin):
         location_dest = self.picking_type_in.default_location_dest_id
         return self.env["stock.move"].create(
             {
-                "name": "Forced Move",
                 "location_id": self.loc_supplier.id,
                 "location_dest_id": location_dest.id,
                 "product_id": self.product.id,
