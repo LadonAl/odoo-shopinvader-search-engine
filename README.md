@@ -1,10 +1,10 @@
-[![Support the OCA](https://odoo-community.org/readme-banner-image)](https://odoo-community.org/get-involved?utm_source=repo-readme)
+
 
 # Shopinvader Search Engine
 <!-- /!\ Non OCA Context : Set here the badge of your runbot / runboat instance. -->
-[![Pre-commit Status](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/pre-commit.yml/badge.svg?branch=19.0)](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/pre-commit.yml?query=branch%3A19.0)
-[![Build Status](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/test.yml/badge.svg?branch=19.0)](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/test.yml?query=branch%3A19.0)
-[![codecov](https://codecov.io/gh/shopinvader/odoo-shopinvader-search-engine/branch/19.0/graph/badge.svg)](https://codecov.io/gh/shopinvader/odoo-shopinvader-search-engine)
+[![Pre-commit Status](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/pre-commit.yml/badge.svg?branch=20.0)](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/pre-commit.yml?query=branch%3A20.0)
+[![Build Status](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/test.yml/badge.svg?branch=20.0)](https://github.com/shopinvader/odoo-shopinvader-search-engine/actions/workflows/test.yml?query=branch%3A20.0)
+[![codecov](https://codecov.io/gh/shopinvader/odoo-shopinvader-search-engine/branch/20.0/graph/badge.svg)](https://codecov.io/gh/shopinvader/odoo-shopinvader-search-engine)
 <!-- /!\ Non OCA Context : Set here the badge of your translation instance. -->
 
 <!-- /!\ do not modify above this line -->

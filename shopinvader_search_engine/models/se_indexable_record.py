@@ -11,8 +11,9 @@ class SeIndexableRecord(models.AbstractModel):
         records = self
         if index_id:
             records = records.filtered(
-                lambda rec, index_id=index_id: index_id
-                in rec.se_binding_ids.mapped("index_id").ids
+                lambda rec, index_id=index_id: (
+                    index_id in rec.se_binding_ids.mapped("index_id").ids
+                )
             )
         return records
 
