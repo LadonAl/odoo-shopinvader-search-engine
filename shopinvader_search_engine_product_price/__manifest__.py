@@ -11,6 +11,6 @@
     "website": "https://github.com/shopinvader/odoo-shopinvader-search-engine",
     "depends": ["product_get_price_helper", "shopinvader_search_engine"],
     "data": ["views/se_backend.xml", "views/se_index.xml"],
-    "installable": True,
+    "installable": False,
     "development_status": "Alpha",
 }

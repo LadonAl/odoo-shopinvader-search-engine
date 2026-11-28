@@ -15,5 +15,5 @@
     ],
     "data": [],
     "development_status": "Alpha",
-    "installable": True,
+    "installable": False,
 }

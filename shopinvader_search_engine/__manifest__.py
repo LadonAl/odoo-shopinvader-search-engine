@@ -14,6 +14,6 @@
         "shopinvader_product",
     ],
     "data": [],
-    "installable": True,
+    "installable": False,
     "development_status": "Alpha",
 }
