@@ -1,6 +1,8 @@
 # Copyright 2023 ACSONE SA/NV
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
+from odoo import Command
+
 from odoo.addons.shopinvader_search_engine.tests.common import TestBindingIndexBase
 
 
@@ -15,7 +17,26 @@ class TestProductBinding(TestBindingIndexBase):
                 "serializer_type": "shopinvader_product_exports",
             }
         )
-        self.product = self.env.ref("product.product_product_4b")
+        # Demo data is not loaded in tests: same pricelist as the one of
+        # product_get_price_helper and a product with the price of the old demo one
+        self.pricelist = self.env["product.pricelist"].create(
+            {
+                "name": "Business Pricelist",
+                "currency_id": self.env.ref("base.USD").id,
+                "item_ids": [
+                    Command.create(
+                        {
+                            "base": "list_price",
+                            "compute_price": "percentage",
+                            "percent_price": 20,
+                        }
+                    )
+                ],
+            }
+        )
+        self.product = self.env["product.product"].create(
+            {"name": "Customizable Desk", "list_price": 750.0}
+        )
         self.product_binding = self.product._add_to_index(self.index)
         return rv
 
@@ -33,9 +54,7 @@ class TestProductBinding(TestBindingIndexBase):
         )
 
     def test_binding_price_pricelist(self):
-        self.index.backend_id.pricelist_id = self.env.ref(
-            "product_get_price_helper.pricelist_1"
-        )
+        self.index.backend_id.pricelist_id = self.pricelist
         self.product_binding.recompute_json()
         data = self.product_binding.data
         self.assertEqual(
