@@ -42,14 +42,16 @@ class StockMove(models.Model):
         self._jobify_product_stock_update()
         return result
 
-    def _action_confirm(self, merge=True, merge_into=False):
+    def _action_confirm(self, merge=True, merge_into=False, create_proc=True):
         """
 
         :return: stock.move recordset
         """
         # action_confirm on stock_move method can return a new recorset in
         # case of BOM
-        result = super()._action_confirm(merge=merge, merge_into=merge_into)
+        result = super()._action_confirm(
+            merge=merge, merge_into=merge_into, create_proc=create_proc
+        )
         result._jobify_product_stock_update()
         return result
 

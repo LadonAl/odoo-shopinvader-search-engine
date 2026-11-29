@@ -15,13 +15,13 @@ class TestProductProduct(StockCommonCase):
         res = {
             "global": {
                 "qty": prod.with_context(
-                    warehouse=list(warehouse_recs.ids)
+                    warehouse_id=list(warehouse_recs.ids)
                 ).qty_available
             },
         }
         for wh in warehouse_recs:
             key = self.index._make_warehouse_key(wh)
-            res[key] = {"qty": prod.with_context(warehouse=wh.id).qty_available}
+            res[key] = {"qty": prod.with_context(warehouse_id=wh.id).qty_available}
         return res
 
     def test_update_qty_from_wizard(self):
@@ -82,3 +82,12 @@ class TestProductProduct(StockCommonCase):
             self.perform_jobs(jobs)
         expected = self._expectect_qty_by_wh(warehouses, self.product)
         self.assertEqual(self.product_binding.data["stock"], expected)
+        # the quantity is computed for each warehouse, not for all of them
+        self.assertEqual(
+            {key: stock["qty"] for key, stock in expected.items()},
+            {
+                "global": 300.0,
+                self.index._make_warehouse_key(self.warehouse_1): 100.0,
+                self.index._make_warehouse_key(self.warehouse_2): 200.0,
+            },
+        )
