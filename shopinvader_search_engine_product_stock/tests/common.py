@@ -76,7 +76,7 @@ class StockCommonCase(TestBindingIndexBase, JobMixin):
                 "location_dest_id": location_dest.id,
                 "product_id": self.product.id,
                 "product_uom_qty": 2.0,
-                "product_uom": self.product.uom_id.id,
+                "uom_id": self.product.uom_id.id,
                 "picking_type_id": self.picking_type_in.id,
             }
         )

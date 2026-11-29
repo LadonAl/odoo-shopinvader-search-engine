@@ -7,7 +7,7 @@ from odoo.addons.shopinvader_product.schemas import ProductProduct as BaseProduc
 
 
 class ProductProduct(BaseProduct, extends=True):
-    stock: dict[str, Any] = {}
+    stock: dict[str, Any] = {}  # noqa: RUF012
 
     @classmethod
     def from_product_product(cls, odoo_rec):
