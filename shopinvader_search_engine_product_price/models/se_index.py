@@ -9,7 +9,6 @@ class SeIndex(models.Model):
 
     pricelist_id = fields.Many2one(
         "product.pricelist",
-        string="Pricelist",
         help="Define pricelist for price computation, "
         "keep empty to take configuration from the backend",
     )
