@@ -4,7 +4,7 @@
 {
     "name": "Shopinvader Search Engine Update",
     "summary": "Shopinvader: Mark product binding to export on product update",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "license": "AGPL-3",
     "author": "ACSONE SA/NV,Odoo Community Association (OCA)",
     "website": "https://github.com/shopinvader/odoo-shopinvader-search-engine",
@@ -13,5 +13,4 @@
     ],
     "data": [],
     "development_status": "Alpha",
-    "installable": False,
 }
