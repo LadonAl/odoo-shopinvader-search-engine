@@ -11,12 +11,6 @@ from odoo.addons.extendable.tests.common import ExtendableMixin
 
 
 class TestBindingIndexBase(TestSeBackendCaseBase, ExtendableMixin):
-    @classmethod
-    def setUpClass(cls):
-        super().setUpClass()
-        cls.init_extendable_registry()
-        cls.addClassCleanup(cls.reset_extendable_registry)
-
     def setUp(self):
         super().setUp()
         # Load fake models ->/
@@ -27,6 +21,11 @@ class TestBindingIndexBase(TestSeBackendCaseBase, ExtendableMixin):
         )
 
         load_fake_models(self, SeIndex, SeBackend)
+        # Loading models re-runs the registry hooks, which rebuild the extendable
+        # classes: a registry built before would hold classes whose ``super()``
+        # no longer matches (TypeError). Build the one of the test after.
+        self.init_extendable_registry()
+        self.addCleanup(self.reset_extendable_registry)
         self.se_adapter = FakeSeAdapter
         self.backend = self.env["se.backend"].create(
             {"name": "Fake SE", "tech_name": "fake_se", "backend_type": "fake"}
